@@ -4,7 +4,11 @@ server:
 spring:
   application:
     name: ms-module-draw
-
+  datasource:
+    url: jdbc:mysql://${MS_MYSQL_HOST:127.0.0.1}:${MS_MYSQL_PORT:23306}/${MS_AGENT_DB_NAME:ms_agent}?useUnicode=true&characterEncoding=utf8&serverTimezone=UTC
+    username: ${MS_DB_USERNAME:root}
+    password: ${MS_DB_PASSWORD:7891919}
+    driver-class-name: com.mysql.cj.jdbc.Driver
   cloud:
     nacos:
       # Nacos 3.3 客户端端口 8848，已映射到宿主机 28848
