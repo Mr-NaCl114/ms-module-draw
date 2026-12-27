@@ -10,8 +10,15 @@
     </parent>
 
     <artifactId>ms-module-draw</artifactId>
-    <name>MathStreak Draw Module</name>
+    <name>ms-module-draw</name>
     <description>Draw service for MathStreak</description>
+
+    <dependencies>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-autoconfigure</artifactId>
+        </dependency>
+    </dependencies>
 
     <build>
         <plugins>
